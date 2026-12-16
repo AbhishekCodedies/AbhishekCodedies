@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td width="190" align="center" valign="middle">
-      <img src="assets/profile-photo.webp" alt="Abhishek Kumar" width="165" />
+      <img src="./assets/profile-photo.webp" alt="Abhishek Kumar" width="165" />
     </td>
     <td valign="middle">
       <h1>Hi, I'm Abhishek Kumar 👋</h1>
