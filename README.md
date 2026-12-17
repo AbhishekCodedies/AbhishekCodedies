@@ -1,33 +1,28 @@
 <!-- Professional Introduction -->
-<table>
-  <tr>
-    <td width="190" align="center" valign="middle">
-      <img src="./assets/profile-photo.webp" alt="Abhishek Kumar" width="165" />
-    </td>
-    <td valign="middle">
-      <h1>Hi, I'm Abhishek Kumar 👋</h1>
-      <h3>Software Developer &nbsp;|&nbsp; Data Analyst</h3>
-      <p>
-        <strong>B.Tech Graduate in Computer Science Engineering</strong> &nbsp;•&nbsp; Chandigarh University
-      </p>
-      <p>
-        Building full-stack web applications, data-driven dashboards, and machine learning solutions with clean code and practical analytics.
-      </p>
-      <p>
-        <a href="https://github.com/AbhishekCodedies">
-          <img src="https://img.shields.io/badge/GitHub-AbhishekCodedies-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-        </a>
-        <a href="https://www.linkedin.com/in/abhishek-kumar-t44/">
-          <img src="https://img.shields.io/badge/LinkedIn-Abhishek_Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-        </a>
-        <a href="mailto:abhishekcse556@gmail.com">
-          <img src="https://img.shields.io/badge/Email-abhishekcse556%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-        </a>
-        <img src="https://komarev.com/ghpvc/?username=AbhishekCodedies&color=0969da&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-      </p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+<h1>Hi, I'm Abhishek Kumar 👋</h1>
+<h3>Software Developer &nbsp;|&nbsp; Data Analyst</h3>
+<p>
+  <strong>B.Tech Graduate in Computer Science Engineering</strong> &nbsp;•&nbsp; Chandigarh University
+</p>
+<p>
+  Building full-stack web applications, data-driven dashboards, and machine learning solutions with clean code and practical analytics.
+</p>
+<p>
+  <a href="https://github.com/AbhishekCodedies">
+    <img src="https://img.shields.io/badge/GitHub-AbhishekCodedies-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/abhishek-kumar-t44/">
+    <img src="https://img.shields.io/badge/LinkedIn-Abhishek_Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:abhishekcse556@gmail.com">
+    <img src="https://img.shields.io/badge/Email-abhishekcse556%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=AbhishekCodedies&color=0969da&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
+
+</div>
 
 ---
 
